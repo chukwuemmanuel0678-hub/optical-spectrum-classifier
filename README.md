@@ -84,19 +84,6 @@ jupyter notebook Optical_Spectrum_Classifier.ipynb
 
 Run the cells in order. The resulting model expects 448 finite intensity values corresponding to the original spectral coordinate grid. The notebook demonstrates prediction of an unseen specimen and saves the selected pipeline with its wavenumber array.
 
-## Project files
-
-| File | Description |
-|---|---|
-| `Optical_Spectrum_Classifier.ipynb` | Data audit, EDA, PCA, model selection and evaluation |
-| `data/MIRFreshMeats.csv` | Original, attributed spectroscopy dataset |
-| `assets/measured_spectral_fingerprints.png` | Development-set spectra |
-| `assets/held_out_confusion_matrices.png` | Final evaluation figure |
-| `cross_validation_results.csv` | Development model comparison |
-| `held_out_results.csv` | Scan- and specimen-level test metrics |
-| `specimen_predictions.csv` | Predictions for held-out physical specimens |
-| `measurement_stress_test.csv` | Perturbation sensitivity results |
-| `optical_spectrum_model.joblib` | Selected fitted pipeline and spectral grid |
 
 ## Limitations and further work
 
