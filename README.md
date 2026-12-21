@@ -19,9 +19,6 @@ The project uses `MIRFreshMeats.csv`, an academic dataset of mid-infrared spectr
 
 There are 20 physical specimens for each of the three classes. The original column headers also include supplier, sample number and acquisition run. These fields are used to track observations and design the evaluation, not as inputs to the classifier.
 
-![Individual measured development spectra and class-average spectra with standard deviation bands.](assets/measured_spectral_fingerprints.png)
-
-*Figure 1. Real measured ATR-FTIR spectra. The left panel shows individual development scans; the right compares the mean spectral fingerprint and variability within each material class.*
 
 The source data use wavenumber in cm⁻¹. The numerical intensity scale is retained as supplied rather than being relabelled as a calibrated absolute absorbance measurement.
 
@@ -61,9 +58,6 @@ The results below are taken from the executed notebook.
 | PCA + SVM | 0.990 | **93.3%** | 93.3% |
 | PCA + Random Forest | 0.979 | 83.3% | 86.7% |
 
-![Confusion matrices for single-scan predictions and mean-spectrum predictions from the held-out physical samples.](assets/held_out_confusion_matrices.png)
-
-*Figure 2. Held-out confusion matrices for the full-spectrum SVM, selected on development cross-validation. There are 30 separate scans in the left panel and 15 physical specimens in the right panel.*
 
 The full-spectrum SVM performed best on development cross-validation and classified all 15 averaged holdout specimens correctly, although it misclassified two of the 30 individual scans. The two replicate predictions agreed for 13 of the 15 specimens. PCA retained most of the development-set variance and produced competitive performance, but did not improve the selected full-spectrum model in this experiment.
 
